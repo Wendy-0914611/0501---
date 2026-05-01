@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Work+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "primary": "#002819",
+                    "surface-container": "#f0eee8",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary": "#222222",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#b8efd0",
+                    "outline": "#717973",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary-container": "#fed65b",
+                    "surface-container-low": "#f6f3ed",
+                    "on-primary-fixed": "#002114",
+                    "inverse-surface": "#31312d",
+                    "background": "#fcf9f3",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e5e2dc",
+                    "surface-bright": "#fcf9f3",
+                    "secondary-fixed": "#ffe088",
+                    "inverse-primary": "#9cd2b5",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1c1c18",
+                    "on-secondary-container": "#745c00",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary-container": "#77ac90",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#735c00",
+                    "on-primary-fixed-variant": "#1b503a",
+                    "tertiary-fixed": "#e4e2e1",
+                    "on-tertiary-container": "#a1a0a0",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#c0c9c1",
+                    "surface-container-highest": "#e5e2dc",
+                    "tertiary-container": "#373737",
+                    "surface-tint": "#356850",
+                    "primary-container": "#06402b",
+                    "surface-dim": "#dcdad4",
+                    "surface-container-high": "#ebe8e2",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#e9c349",
+                    "surface": "#fcf9f3",
+                    "inverse-on-surface": "#f3f0ea",
+                    "on-surface-variant": "#404943",
+                    "on-surface": "#1c1c18",
+                    "primary-fixed-dim": "#9cd2b5",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max-width": "1280px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px",
+                    "section-padding": "120px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "label-md": ["Work Sans"],
+                    "headline-md": ["Noto Serif"],
+                    "headline-xl": ["Noto Serif"],
+                    "body-md": ["Work Sans"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Work Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .lattice-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #735c00 50%, transparent);
+            position: relative;
+            width: 100%;
+        }
+        .lattice-divider::after {
+            content: '⬥';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #fcf9f3;
+            padding: 0 1rem;
+            color: #735c00;
+            font-size: 1.2rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 md:px-12 bg-stone-50/90 backdrop-blur-md border-b border-amber-200/50">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-emerald-900 cursor-pointer" data-icon="menu">menu</span>
+<nav class="hidden md:flex gap-8">
+<a class="font-serif tracking-wide uppercase text-sm text-amber-600 border-b border-amber-500 transition-all duration-300" href="2.html">Menu</a>
+<a class="font-serif tracking-wide uppercase text-sm text-emerald-900/70 hover:text-amber-600 transition-all duration-300" href="3.html">Private Dining</a>
+<a class="font-serif tracking-wide uppercase text-sm text-emerald-900/70 hover:text-amber-600 transition-all duration-300" href="3.html#gallery">Gallery</a>
+<a class="font-serif tracking-wide uppercase text-sm text-emerald-900/70 hover:text-amber-600 transition-all duration-300" href="4.html">Reservations</a>
+</nav>
+</div>
+<a href="1.html" class="absolute left-1/2 -translate-x-1/2 font-serif text-2xl font-semibold tracking-widest text-emerald-900 hover:opacity-80 transition-opacity">YUE GARDEN</a>
+<div class="flex items-center gap-6">
+<a href="4.html" class="font-serif tracking-wide uppercase text-sm text-emerald-900 scale-100 active:scale-95 transition-transform inline-block">BOOK NOW</a>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[707px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Beautifully set table" class="w-full h-full object-cover" data-alt="A luxurious high-end dining table set with exquisite fine bone china and polished gold cutlery. The table is located in a sunlit Eastern garden pavilion with intricate wooden lattice windows in the background. Soft morning light filters through the foliage, creating a serene and sophisticated atmosphere consistent with a dark emerald and gold brand palette. The scene evokes a sense of tranquil, high-end hospitality and culinary excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXcy5TFZD5ig0L1x7pBJPO_TXyyq3Lc6ItYhh-st4kzz4fogteQkEmrpSjZB2Xr4hYosjd6RYkZcVY1Oy3wh8fHV3IGCgH3bKh3f03t3aD6M4P7uXVnwAezm8F3Q6NvzqaNwDzhC8xTGEtDNIsUQN0FXNfbwfDDc5VWw3i8aVS3dECiFHooDgx4K1ieM9gVcVQ69kOIbHJ8TbRw0AhBsgTPN0PL019KxroksZkClXIL6W4VBsGuoc62DRQirKmM4RcpHa2WXEodS4"/>
+<div class="absolute inset-0 bg-primary/20"></div>
+</div>
+<div class="relative z-10 text-center text-on-primary max-w-4xl px-4">
+<h1 class="font-headline-xl text-headline-xl mb-6 text-white"> Culinary Artistry at Tung Yuan Hsuan</h1>
+<p class="font-body-lg text-body-lg text-stone-100 max-w-2xl mx-auto">Discover the fusion of Cantonese tradition and Taiwanese local ingredients in a setting inspired by the timeless beauty of Eastern gardens.</p>
+</div>
+</section>
+<!-- Signature Classics -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Signature Classics</h2>
+<div class="lattice-divider max-w-xs mx-auto mb-8"></div>
+<p class="font-body-md text-body-md text-outline italic">Masterpieces from our Executive Chef</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Crispy Roast Duck -->
+<div class="group border border-amber-200/50 hover:border-secondary transition-colors">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Crispy Roast Duck" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a perfectly roasted crispy Peking duck with glossy golden-brown skin, carved and served on a minimalist white ceramic platter. The dish is garnished with delicate microgreens and surrounded by steam. The background is a dark emerald green textured wall with subtle golden accents, lit with professional food photography lighting that highlights the texture and richness of the dish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhcOsRfIO-O5VAHyxPI16_ceoRms_Wi4iJbmMzUCCzG_ti-TtK9TxQIdWCpce9-6gsM7qrful3FdX_jDfPLq1-GUncZuKW2daqqmNil1XyYY7M9OIJBKtIJ-EM1Yb5H34KxLWBHYm7Hzd5OusL_lJ6CW47MHVI1vYFrUi9dN8kxULLk0oDJBfT55k6kBqmvedgqyZUj1dW8ezlc5rhaH7XscxF4vR0InayZC0rGl4OJc4YSVtZzL1kZciwAQp28VZJ6Zuq3EvAQHw"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Crispy Roast Duck (脆皮烤鴨)</h3>
+<span class="font-label-md text-label-md text-secondary">NT$ 2,200</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">A 48-hour preparation process. Thin, honey-glazed crispy skin served with handmade pancakes and house-made plum sauce.</p>
+<p class="font-label-md text-label-md text-error tracking-tighter">* Requires 2-day pre-order</p>
+</div>
+</div>
+<!-- Steamed Dragon Tiger Grouper -->
+<div class="group border border-amber-200/50 hover:border-secondary transition-colors">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Steamed Dragon Tiger Grouper" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A steamed whole Dragon Tiger Grouper fish presented on an elegant elongated porcelain dish, topped with finely julienned ginger, scallions, and red chilies. The fish is glistening with a light soy-based sauce. The setting is minimal and clean, with a focus on the freshness of the ingredients and a high-end gourmet presentation that feels both traditional and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCny9_4cxp7Eaa-Usz1n5iMwF2y_PQz0Yx9Ubk_Ytx0RTta-h0TPBt2X4xiBfmUgtHW10inrxsLJM7kIRiL6t_dudzHqW_3nJwO91wAVkHV411oDr38AKjK8uXwkIrZHkQKil2dogFI1wxyfvUoePncEJtFw9-qUJblWCQlocVUxZGZZ38E6vtkIvaAAuQBuP9Evgfq11z3u8w5vn4EtzBMJSYE3LHjntJ_hjZIeInWCacLI8avHDytcMm9dv_51tS3_QzBimYPQM"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Dragon Tiger Grouper (清蒸龍虎斑)</h3>
+<span class="font-label-md text-label-md text-secondary">NT$ 1,600</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Fresh from local waters, steamed to perfection with scallions, ginger, and our signature light aged soy sauce.</p>
+</div>
+</div>
+<!-- Har Gow -->
+<div class="group border border-amber-200/50 hover:border-secondary transition-colors">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Har Gow" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Gourmet Har Gow shrimp dumplings served in a traditional bamboo steamer lined with dark green leaves. The dumplings feature translucent, pleated skins revealing large pink prawns inside. Golden leaf flakes are delicately placed on top for a luxurious touch. The lighting is soft and atmospheric, highlighting the intricate texture of the dumpling skins against a dark, moody background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTMNGVn9M_cqjO_ROsVf8rIrMVkIzve2mgz1qZBC74srGwvCp2SB2kuGEpdrXIIfd1LTatEqAh8aK2MDboQR26gT38W3Bqyr-SnlbCo88DSA1nnwpANRr8dClfUgrvV04t24Z75Dwo7LfxGdEU3BFVqX95ikoJKMtmFiY8XewGtrjq_r3x_5jAoUl1B68TjwqjgIFoVH7iDShIdhSV4iFUEwoh-YMhnGZCZkOOO0xysBp2b7pzVPb3R3Iay84dSA0yYA615u5QDuI"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-primary">Har Gow (極品鮮蝦餃)</h3>
+<span class="font-label-md text-label-md text-secondary">NT$ 280</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Translucent pleated skin filled with premium tiger prawns and bamboo shoots. Handcrafted daily by our dim sum master.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gourmet Meal Kits -->
+<section id="gift" class="bg-primary py-section-padding text-on-primary">
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<h2 class="font-headline-lg text-headline-lg text-secondary-fixed-dim mb-6">Gourmet Meal Kits (功夫菜冷凍包)</h2>
+<p class="font-body-lg text-body-lg text-surface-variant mb-8 leading-relaxed">Bring the essence of Tung Yuan Hsuan to your home table. Our 'Kung Fu' meal kits are prepared using the same traditional techniques and premium ingredients as our restaurant service, then flash-frozen to preserve every nuance of flavor.</p>
+<ul class="space-y-6 mb-10">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim" data-icon="restaurant">restaurant</span>
+<span class="font-label-md text-label-md">Signature Braised Pork Belly Kit</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-md text-label-md">Double-Boiled Chicken Soup with Ginseng</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim" data-icon="card_giftcard">card_giftcard</span>
+<span class="font-label-md text-label-md">Elegant Gift Box Packaging</span>
+</li>
+</ul>
+<a href="#gift" class="px-10 py-4 border border-secondary-fixed-dim text-secondary-fixed-dim font-serif tracking-widest uppercase text-sm hover:bg-secondary-fixed-dim hover:text-primary transition-all inline-block">
+                        View Gift Selection
+                    </a>
+</div>
+<div class="order-1 md:order-2">
+<div class="relative aspect-square border-8 border-primary-container p-4">
+<img alt="Gourmet Meal Kits Gift Box" class="w-full h-full object-cover" data-alt="An elegant, deep emerald green gift box containing gourmet frozen meal kits from a high-end restaurant. The packaging features gold-foiled Chinese calligraphy and minimalist floral patterns. The box is partially open to reveal neatly sealed, professional-grade vacuum bags of traditional soups and stews. The entire scene is set against a dark wood background with soft, focused lighting that creates a premium, gift-worthy feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTWFSaW79d2tDPdqoBi5nYv76-gNRCafU_FESAxK6ZefFLgi5iJ9NR9Zhjwwflkml2CdqT7TXLuCRXMTstLJkKmDL-tM9NwwucfWlqID9MaHKwowUWSQNdWRwQgLQiJW_3Zpd0w1JdcKIcE-7ECfS65piRqvfmoYUKVq2TltMC1iZOWlM_5TFDmlpvfq_d3WUGX69YtwlsQDbdkVowKzV8mpq-oEAsM2rDXibmuYmh0mmQcGgqbk-xgcq7RTsrFB4xO6njFBdVqCA"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Vegetarian Course -->
+<section class="py-section-padding bg-surface-container-low">
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Vegetarian Course (精緻素食套餐)</h2>
+<div class="lattice-divider mb-8"></div>
+<p class="font-body-md text-body-md text-on-surface-variant">Sophisticated plant-based dining that honors the purity of seasonal harvests. A symphony of textures and subtle flavors.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-white p-12 border border-amber-100 flex flex-col justify-center">
+<div class="space-y-8">
+<div class="border-b border-stone-100 pb-4">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">Mountain Yam &amp; Asparagus</h4>
+<span class="font-label-md text-label-md text-secondary">Course I</span>
+</div>
+<p class="font-body-md text-body-md text-outline">Stir-fried with black fungus and goji berries in a light ginger glaze.</p>
+</div>
+<div class="border-b border-stone-100 pb-4">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">Truffle Wild Mushroom Medley</h4>
+<span class="font-label-md text-label-md text-secondary">Course II</span>
+</div>
+<p class="font-body-md text-body-md text-outline">A fragrant selection of seasonal fungi infused with black truffle oil.</p>
+</div>
+<div class="border-b border-stone-100 pb-4">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-headline-md text-headline-md text-primary">Braised Silken Tofu</h4>
+<span class="font-label-md text-label-md text-secondary">Course III</span>
+</div>
+<p class="font-body-md text-body-md text-outline">Organic tofu with braised bamboo shoots and local mustard greens.</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<img alt="Vegetarian Dish 1" class="w-full h-full object-cover" data-alt="A beautifully plated vegetarian dish featuring vibrant green asparagus, mountain yam slices, and red goji berries on a handcrafted white ceramic plate. The food is arranged with artistic precision, reflecting a minimalist and healthy aesthetic. The lighting is bright and natural, suggesting a fresh and sophisticated dining experience in a light-mode setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC20BWI73MDIlpKfC2sCy9MS9BHhwetpyzf8UxKF97DKzQTx2R_HIkLttUtHlxrtxs9yYmH0-rT8Bvt3JPQXk_tlOjEujHVaduD9Y3K2HTQdshqw0qdnYtr_2lDsX5QHuOUtwrAHc3ktszQmtY7q9wsZ3mf0Z-SmTH8AdKVqwiR6GYx-oG4GLYHSG-L1kqyng_Xf0vEZ-3yY4AcRT-MNG_daKKVL00Ek3DsQPz7SBs_nIjlwBm-G86RdxYfonRdiFrDHQps0FBKHxg"/>
+<img alt="Vegetarian Dish 2" class="w-full h-full object-cover" data-alt="A variety of fresh seasonal mushrooms and organic vegetables artfully arranged on a rustic wooden table. The composition includes black fungus, bamboo shoots, and vibrant greens. The lighting is soft and earthy, emphasizing the natural textures and colors of the ingredients, consistent with the premium vegetarian menu theme of the restaurant." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBym_hiOCkSIwk-eqFwqpLomZ6OLpAT7TYO2DiEDl2J23jU6sEU9CKdD2x9HW3DyDV2CqSXjDd9SU1YvwfCbUVGX-p8zoinn2yU5cHKntapmAigZanvHsmk4B-iWA1PR_bA7wAmYVpuczVQE7sS66ouL4-9JEb-Tb7Gm3eTDtswcWRrtkPIV561hOK8I_Fa_ucvo5aStM6DVAkhjyeu4duEhp7_NbteJJfIK86HY-qGZMYNeU2KoW2x-DV66oVHx1xjkFiL8_Rlhek"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 md:px-24 flex flex-col items-center gap-8 bg-emerald-900">
+<div class="font-serif text-xl text-amber-200">YUE GARDEN</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12">
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="2.html">Menu</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="3.html">Private Dining</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="3.html#gallery">Gallery</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="4.html">Reservations</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="4.html#contact">Contact</a>
+</div>
+<div class="w-24 h-px bg-amber-500/20"></div>
+<p class="font-serif text-xs tracking-[0.2em] uppercase text-amber-200 text-center">© 2024 YUE GARDEN CHIAYI. ALL RIGHTS RESERVED.</p>
+</footer>
+</body></html>

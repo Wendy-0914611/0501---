@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "primary": "#002819",
+                    "surface-container": "#f0eee8",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary": "#222222",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#b8efd0",
+                    "outline": "#717973",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary-container": "#fed65b",
+                    "surface-container-low": "#f6f3ed",
+                    "on-primary-fixed": "#002114",
+                    "inverse-surface": "#31312d",
+                    "background": "#fcf9f3",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e5e2dc",
+                    "surface-bright": "#fcf9f3",
+                    "secondary-fixed": "#ffe088",
+                    "inverse-primary": "#9cd2b5",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1c1c18",
+                    "on-secondary-container": "#745c00",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary-container": "#77ac90",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#735c00",
+                    "on-primary-fixed-variant": "#1b503a",
+                    "tertiary-fixed": "#e4e2e1",
+                    "on-tertiary-container": "#a1a0a0",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#c0c9c1",
+                    "surface-container-highest": "#e5e2dc",
+                    "tertiary-container": "#373737",
+                    "surface-tint": "#356850",
+                    "primary-container": "#06402b",
+                    "surface-dim": "#dcdad4",
+                    "surface-container-high": "#ebe8e2",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#e9c349",
+                    "surface": "#fcf9f3",
+                    "inverse-on-surface": "#f3f0ea",
+                    "on-surface-variant": "#404943",
+                    "on-surface": "#1c1c18",
+                    "primary-fixed-dim": "#9cd2b5",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max-width": "1280px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px",
+                    "section-padding": "120px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "label-md": ["Work Sans"],
+                    "headline-md": ["Noto Serif"],
+                    "headline-xl": ["Noto Serif"],
+                    "body-md": ["Work Sans"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Work Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .lattice-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 20 L40 20 M20 0 L20 40 M0 0 L40 40 M40 0 L0 40' stroke='%23735c00' stroke-width='0.5' fill='none' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .custom-divider {
+            position: relative;
+            height: 1px;
+            width: 100%;
+            background-color: #c0c9c1;
+        }
+        .custom-divider::after {
+            content: "◆";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: #fcf9f3;
+            padding: 0 10px;
+            color: #735c00;
+            font-size: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 md:px-12 bg-stone-50/90 backdrop-blur-md border-b border-amber-200/50">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-emerald-900 cursor-pointer">menu</span>
+<a href="1.html" class="font-serif text-2xl font-semibold tracking-widest text-emerald-900 hover:opacity-80 transition-opacity">YUE GARDEN</a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-serif tracking-wide uppercase text-sm text-emerald-900/70 hover:text-amber-600 transition-all duration-300" href="2.html">Menu</a>
+<a class="font-serif tracking-wide uppercase text-sm text-emerald-900/70 hover:text-amber-600 transition-all duration-300" href="3.html">Private Dining</a>
+<a class="font-serif tracking-wide uppercase text-sm text-emerald-900/70 hover:text-amber-600 transition-all duration-300" href="3.html#gallery">Gallery</a>
+<a class="font-serif tracking-wide uppercase text-sm text-amber-600 border-b border-amber-500" href="4.html">Reservations</a>
+</nav>
+<a href="4.html" class="bg-primary text-secondary-fixed px-6 py-2 font-serif tracking-wide uppercase text-sm scale-100 active:scale-95 transition-transform inline-block">
+            BOOK NOW
+        </a>
+</header>
+<main class="pt-24 min-h-screen">
+<!-- Hero Section -->
+<section class="relative w-full h-[353px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-primary-container/20 z-10"></div>
+<img alt="Table Reservations at YUE GARDEN" class="absolute inset-0 w-full h-full object-cover grayscale-[20%] sepia-[10%]" data-alt="A high-end, minimalist interior of a traditional Chinese garden restaurant with dark wood lattice screens and soft warm ambient lighting. The scene captures a tranquil afternoon with subtle dust motes dancing in sunbeams filtering through the windows. The aesthetic is sophisticated and serene, using deep emerald tones and natural textures to evoke luxury and historical depth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgy00DWqXzgf4mAt0Q0AyadIOjmElq7OrPUh1MK5eahA0U0EIUMMgvnVgeiWiK4F6YeYDM3ndYmKMTfgO82S1r_BhoVildkiel5HQq-mSi6CLqUIDGyu35aDNs_7sayUlb0dWw8-jA3KESznJHIxAh74LtX9IaR8332AuuMtVvdiOBziERUYwlP3FpZ87B7w-27uiyMn83dg08OEH8zHW_IbDfHL_YqtmD-lrwU450gQSH1hw4qXbBpVuG7sN4BV1bxpFCeXGS6_Q"/>
+<div class="relative z-20 text-center">
+<h1 class="font-headline-xl text-on-primary-fixed mb-4">Table Reservations</h1>
+<div class="w-24 h-px bg-secondary mx-auto"></div>
+</div>
+</section>
+<!-- Booking Section -->
+<section class="max-w-4xl mx-auto px-6 py-20 lattice-pattern">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<!-- Reservation Form -->
+<div class="md:col-span-8 bg-surface-container-lowest p-8 md:p-12 border border-outline-variant shadow-sm">
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Reservation Date</label>
+<input class="border-0 border-b border-outline-variant bg-transparent py-2 focus:ring-0 focus:border-secondary transition-colors font-body-md text-on-surface" type="date"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Number of Guests</label>
+<select class="border-0 border-b border-outline-variant bg-transparent py-2 focus:ring-0 focus:border-secondary transition-colors font-body-md text-on-surface">
+<option>2 Guests</option>
+<option>4 Guests</option>
+<option>6 Guests</option>
+<option>8+ Guests (Private Room)</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Dining Period</label>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center p-4 border border-outline-variant cursor-pointer hover:border-secondary transition-all group">
+<input class="text-secondary focus:ring-secondary" id="lunch" name="time_slot" type="radio"/>
+<label class="ml-3 font-body-md text-on-surface cursor-pointer" for="lunch">Lunch (11:00 - 14:00)</label>
+</div>
+<div class="flex items-center p-4 border border-outline-variant cursor-pointer hover:border-secondary transition-all group">
+<input class="text-secondary focus:ring-secondary" id="dinner" name="time_slot" type="radio"/>
+<label class="ml-3 font-body-md text-on-surface cursor-pointer" for="dinner">Dinner (17:00 - 21:00)</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest text-[10px]">Special Requests</label>
+<textarea class="border border-outline-variant bg-transparent p-4 focus:ring-0 focus:border-secondary transition-colors font-body-md text-on-surface placeholder:text-outline-variant/60" placeholder="e.g., Pre-order Roast Duck, Birthday Celebration, Private Room request..." rows="4"></textarea>
+</div>
+<div class="pt-4">
+<button class="w-full bg-primary text-secondary-fixed py-4 font-serif tracking-widest uppercase text-sm hover:bg-primary-container transition-all active:scale-[0.98]" type="submit">
+                                Confirm Booking
+                            </button>
+</div>
+</form>
+</div>
+<!-- Contact & Info Sidebar -->
+<div id="contact" class="md:col-span-4 space-y-10">
+<div class="space-y-4">
+<h3 class="font-headline-md text-primary">Immediate Inquiries</h3>
+<p class="font-body-md text-on-surface-variant">For same-day reservations or larger parties, please contact our concierge directly.</p>
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined">call</span>
+<span class="font-headline-md">05-277-2266</span>
+</div>
+</div>
+<div class="custom-divider"></div>
+<div class="space-y-4">
+<h3 class="font-label-md text-primary uppercase tracking-widest">Important Terms</h3>
+<ul class="space-y-4 font-body-md text-on-surface-variant text-sm">
+<li class="flex gap-2">
+<span class="text-secondary">•</span>
+<span>Pre-order for our Signature Roast Duck must be placed at least 24 hours in advance.</span>
+</li>
+<li class="flex gap-2">
+<span class="text-secondary">•</span>
+<span>Private dining rooms require a minimum spend of NT$12,000.</span>
+</li>
+<li class="flex gap-2">
+<span class="text-secondary">•</span>
+<span>Reservations are held for 15 minutes. Please contact us if you are running late.</span>
+</li>
+</ul>
+</div>
+<div class="p-6 bg-surface-container-high border border-amber-200/30">
+<div class="flex flex-col items-center text-center gap-3">
+<span class="material-symbols-outlined text-secondary text-4xl">restaurant</span>
+<p class="font-serif italic text-sm text-primary">"A journey through the flavors of Chiayi, served with the grace of an ancient garden."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Image Gallery / Visual Break -->
+<section class="w-full h-[530px] grid grid-cols-2 md:grid-cols-4 gap-2 px-2 pb-2">
+<div class="relative overflow-hidden h-full">
+<img alt="Signature Dishes" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Close-up of exquisite Cantonese dim sum served in traditional bamboo steamers. The lighting is high-key and elegant, highlighting the delicate pleats of the dumplings. The background features a soft-focus view of a refined restaurant interior with dark emerald and gold accents, maintaining a high-end luxury food aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMx_PHnQgOZamYFvr5AaJqAkDC6cQ4zgPNdNxkH4ClWcKqLfHpV2VYwgHXUpXi41nIO1ngMF7bQ4039jrlkpcZEAYJkGXztGRYT_WxyUl1g9ZJEqvt-Kkv848sUdrdb9Y9QWVPgCASAGLCjzsAEob0AC0YY3RpuVLzhREMWymvhyx9pKlvgwGxh2AmjaRHD-RsJ5altA4D7wODZz_0_of1BB7BFlz1olkdczeged_G0vX-KW5lyj0ytqQWctgfvlWNaTO2jYspi10"/>
+</div>
+<div class="relative overflow-hidden h-full">
+<img alt="Dining Ambience" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A wide shot of a private dining room in a high-end Chinese restaurant. The table is set with fine white porcelain and polished silverware, reflecting the warm glow of a low-hanging chandelier. The walls are adorned with minimalist traditional ink paintings, and the overall color palette is dominated by creams, golds, and deep greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVEuwM0DI6OdGxW71owgw2iFl9eGtoUtr966NfHxJl8AUJkiHBngTC0K-jHZLyy0-I-Mldc0jSrUZds-IJNiYaN1S2k85hET0Gq3UhI1en7GckoV7CJolnyEb5Zs5B_TUbHZo8f9VI1PDrTmMZ1WupTpxjYeYMns3OhAkIk2CDxz2rirsrjm3DhnCZRBNyGa57Pcf3we3MdpBlik5hTIjC-V3-BkcHBsZidm4Dr8vSfN1BarccBSwdNGoqidQD2OzYD9d5ElzvPB4"/>
+</div>
+<div class="relative overflow-hidden h-full hidden md:block">
+<img alt="Fresh Ingredients" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="An artistic composition of fresh ingredients used in high-end fusion cuisine. Ginger, scallions, and exotic mushrooms are arranged on a dark stone slab. The lighting is dramatic and moody, casting soft shadows that emphasize textures. The aesthetic is clean, organic, and sophisticated, aligning with the Eastern garden design philosophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQCBCPtYkOwoHQpN5Cmfd-sDPFuf8w5jaQ14XPv6NOwTKvnEYY5YyCuxC1UCkOr2dViTebhWWNpJsmpHuwDrxatnzJgfm7h2Q4naN-YSu102uHIGjM6DkWYEGl0cobBnfCwGH6l0sPRY8ajaMrPmeYyKkbJRrF3fNedVTkcVHNaOUamgW-924nxEifyQUeos1BF9Yz5pq3jIKxfGE5CWu5WnGNBUFNak_2_lNEDQDKHrM5Yaych3UWRu8amgrlVjmYMx-OsS0UZuM"/>
+</div>
+<div class="relative overflow-hidden h-full hidden md:block">
+<img alt="Signature Roast Duck" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A perfectly plated signature Cantonese dish featuring crispy duck with a glossy glaze. The plate is modern ceramic with a minimalist gold rim. The background is a soft blur of a high-end dining table, with natural light coming from a nearby garden window. The overall mood is one of culinary excellence and refined luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1yd28c7kEw5LyoJPIo3I4wz6FZYigOvXkdV_XegqVO0crsAOwCSOWs1rLhp79HY71j3CbdLdlssMXwCNHv9iuQULULB-uTGfXEJ0WwlV-SF168XzoXy9QVhUmT4JeCZgNmiobr1foTxwIGbMOABTOccv_bzroKPJSYihFoFoRUH_8mLd_COYTKx4oX5VGDl_TQ8wEjC2_Ph87d1D1znIKtg7M-NFyMtiXVevdgMbGnYgUDWmXLI88n3LS_mNZYHUqIjv663lpWw8"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 md:px-24 flex flex-col items-center gap-8 bg-emerald-900">
+<div class="font-serif text-xl text-amber-200">YUE GARDEN</div>
+<nav class="flex flex-wrap justify-center gap-6 md:gap-12">
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="2.html">Menu</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="3.html">Private Dining</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="3.html#gallery">Gallery</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-amber-200" href="4.html">Reservations</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="w-full max-w-sm h-px bg-amber-500/20"></div>
+<p class="font-serif text-xs tracking-[0.2em] uppercase text-amber-200 opacity-60">© 2024 YUE GARDEN CHIAYI. ALL RIGHTS RESERVED.</p>
+</footer>
+</body></html>

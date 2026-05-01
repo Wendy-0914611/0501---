@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "primary": "#002819",
+                    "surface-container": "#f0eee8",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "tertiary": "#222222",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#b8efd0",
+                    "outline": "#717973",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary-container": "#fed65b",
+                    "surface-container-low": "#f6f3ed",
+                    "on-primary-fixed": "#002114",
+                    "inverse-surface": "#31312d",
+                    "background": "#fcf9f3",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#e5e2dc",
+                    "surface-bright": "#fcf9f3",
+                    "secondary-fixed": "#ffe088",
+                    "inverse-primary": "#9cd2b5",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1c1c18",
+                    "on-secondary-container": "#745c00",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary-container": "#77ac90",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#735c00",
+                    "on-primary-fixed-variant": "#1b503a",
+                    "tertiary-fixed": "#e4e2e1",
+                    "on-tertiary-container": "#a1a0a0",
+                    "on-error": "#ffffff",
+                    "outline-variant": "#c0c9c1",
+                    "surface-container-highest": "#e5e2dc",
+                    "tertiary-container": "#373737",
+                    "surface-tint": "#356850",
+                    "primary-container": "#06402b",
+                    "surface-dim": "#dcdad4",
+                    "surface-container-high": "#ebe8e2",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#e9c349",
+                    "surface": "#fcf9f3",
+                    "inverse-on-surface": "#f3f0ea",
+                    "on-surface-variant": "#404943",
+                    "on-surface": "#1c1c18",
+                    "primary-fixed-dim": "#9cd2b5",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max-width": "1280px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px",
+                    "section-padding": "120px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "label-md": ["Work Sans"],
+                    "headline-md": ["Noto Serif"],
+                    "headline-xl": ["Noto Serif"],
+                    "body-md": ["Work Sans"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Work Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .lattice-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #735c00 50%, transparent);
+            position: relative;
+            margin: 4rem 0;
+        }
+        .lattice-divider::after {
+            content: '⬥';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #fcf9f3;
+            padding: 0 1rem;
+            color: #735c00;
+            font-size: 1.2rem;
+        }
+        .glass-nav {
+            background: rgba(252, 249, 243, 0.9);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 md:px-12 bg-stone-50/90 dark:bg-emerald-950/90 backdrop-blur-md rounded-none border-b border-amber-200/50 shadow-none">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-emerald-900 dark:text-amber-400 cursor-pointer">menu</span>
+<a href="1.html" class="font-serif text-2xl font-semibold tracking-widest text-emerald-900 dark:text-stone-50 hover:opacity-80 transition-opacity">YUE GARDEN</a>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-serif tracking-wide uppercase text-sm">
+<a class="text-emerald-900/70 dark:text-stone-300/70 hover:text-amber-600 dark:hover:text-amber-300 transition-all duration-300" href="2.html">Menu</a>
+<a class="text-amber-600 dark:text-amber-400 border-b border-amber-500 transition-all duration-300" href="3.html">Private Dining</a>
+<a class="text-emerald-900/70 dark:text-stone-300/70 hover:text-amber-600 dark:hover:text-amber-300 transition-all duration-300" href="#gallery">Gallery</a>
+<a class="text-emerald-900/70 dark:text-stone-300/70 hover:text-amber-600 dark:hover:text-amber-300 transition-all duration-300" href="4.html">Reservations</a>
+</nav>
+<a href="4.html" class="bg-primary text-secondary-fixed px-6 py-2 font-serif tracking-widest text-xs hover:bg-primary-container transition-transform active:scale-95 inline-block">BOOK NOW</a>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[707px] w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Architecture of Tranquility" class="w-full h-full object-cover" data-alt="A breathtaking cinematic wide shot of a traditional Eastern garden pavilion at sunrise. The architecture features dark wood beams and intricate lattice windows that perfectly frame a serene koi pond reflecting soft morning light. The color palette is dominated by deep emerald greens of the manicured moss and ancient pine trees, contrasted by the warm golden glow of the rising sun hitting the stone pathways. The atmosphere is quiet, meditative, and profoundly tranquil." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoJOc0jr5AUSovs5BbboeV_jWaAxSkdsedZLgXUhR2WAkUDXDuKcFm9LVvtpqhqrF9PFu9vHVisAFg8CEcNiY7p3_IEKQzxw6opfdujsV9z8U3LCeVaOXlU5rZpxZmbjvNivnv7sDh8QzFcOgNRYRym6_OIDoTQELwTXvXCWkWigDH330xTrdhBMlvMvzFLASKdDGZ6b28GTytrZXl4uPFUjEauOLQGr3g_pC1fKc9ZLs6xlGfP93mttv7QOLvlJBJkXhWRdUaCiM"/>
+<div class="absolute inset-0 bg-primary/20"></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<h1 class="font-headline-xl text-white mb-4 tracking-tighter">Architecture of Tranquility</h1>
+<p class="font-body-lg text-amber-50/90 max-w-2xl mx-auto uppercase tracking-widest text-sm">A sanctuary of refined taste and garden aesthetics</p>
+<div class="mt-8 flex justify-center">
+<div class="w-12 h-px bg-amber-400"></div>
+</div>
+</div>
+</section>
+<!-- Garden-View Booths -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<div class="border border-secondary/20 p-8 md:p-12 bg-surface-container-low relative">
+<div class="absolute -top-4 -left-4 w-12 h-12 border-t-2 border-l-2 border-secondary"></div>
+<h2 class="font-headline-lg text-primary mb-6">Garden-View Booths</h2>
+<p class="font-body-md text-on-surface-variant mb-8 leading-relaxed">
+                            Our private booths are meticulously designed to offer the ultimate sanctuary for your dining experience. Each chamber features floor-to-ceiling windows that act as living frames for our heritage Eastern garden, ensuring every guest enjoys a front-row seat to seasonal beauty.
+                        </p>
+<p class="font-body-md text-on-surface-variant mb-10 italic">
+                            Experience a sense of elevated status and absolute privacy, perfect for intimate celebrations or high-profile business discussions.
+                        </p>
+<a href="4.html" class="border border-secondary text-secondary px-8 py-3 font-label-md hover:bg-secondary hover:text-white transition-colors duration-300 inline-block">INQUIRE PRIVACY</a>
+</div>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Private Dining View" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="A luxury private dining room featuring a minimalist circular wooden table set with fine bone china and golden cutlery. A massive floor-to-ceiling window reveals a lush, manicured Eastern garden with stone lanterns and misty bamboo groves. The interior lighting is soft and warm, highlighting the rich textures of the deep emerald wall coverings and silk-upholstered chairs. The mood is exclusive, high-end, and perfectly peaceful." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoW110j4TsNMQnvKbi3G7QuG0t1KOagpf2_XzJAdm-0d57QU-cJFzZ2UQz19tjs0DYxIBZR0wJoZyPt7WrTyLlDSrCVx5OqUonx2m02DxMcDjwXFQyo2MJ5Y1bIbF3pQsJMIXKdZE4xuU5b2SQqLcEhq6KIbBIFsn9gT_eNbIChwbqXoceTvf_oBd6CfCACrwgMY5A-Tyun-39PiJcK8KWdhv9aoNWALCoIZSYMcvlX-TJ-K2EvaAShl5L-HbCdA2Z8svEhrAcCok"/>
+</div>
+</div>
+</div>
+</section>
+<div class="max-w-container-max-width mx-auto px-margin-mobile">
+<div class="lattice-divider"></div>
+</div>
+<!-- Event Spaces -->
+<section class="py-section-padding bg-primary text-white">
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="font-label-md text-secondary-fixed tracking-[0.3em] uppercase block mb-4">Celebrations &amp; Banquets</span>
+<h2 class="font-headline-xl mb-6">Grand Event Spaces</h2>
+<div class="w-16 h-px bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group">
+<div class="aspect-square overflow-hidden mb-6">
+<img alt="Wedding Hall" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An expansive, opulent ballroom decorated for a high-end wedding banquet. The ceiling features modern interpretations of traditional Chinese lanterns in gold and white. Long banquet tables are draped in heavy cream linens and adorned with tall floral arrangements of white lilies and emerald foliage. The lighting is dramatic and warm, creating an atmosphere of prestigious celebration and professional refinement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx0TCePkbwQjzD2CT3_wszzNIkqMcCj2L8VAkrEqUsVDioBaKLYGgMKzRBBB-r_LBYnwlInn5rQeEOJRtwcSRgR09-Dxe6GBk5186xTuprvI_5wPmIlg8T9j9IhNq_St0dsfXQ4i5bE2Xj3iYBnW-UaadFJnH72M59Zj6BibHGVh2oQ8cCFIdBSjqTeoYqdIgg4NcAWeEKadQo1wUf9F7zdMZ81n8uOMAGK6oukHgAUrZ3ZsfRakm5kEv7Z8a5fAElFHX3tnjYz1U"/>
+</div>
+<h3 class="font-headline-md text-secondary-fixed mb-2">Wedding Hall</h3>
+<p class="font-body-md text-surface-variant/80">Curated ceremonies with professional wedding planners and bespoke floral arrangements.</p>
+</div>
+<div class="group">
+<div class="aspect-square overflow-hidden mb-6">
+<img alt="Executive Suite" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sleek, professional executive boardroom for corporate events. The long table is made of polished dark mahogany, reflecting the warm overhead spotlights. Minimalist Eastern artwork hangs on the walls, and a dedicated tea service station is visible in the corner. The room is equipped with modern AV technology, blending high-end business needs with a refined garden-inspired aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw4yl-cmiB4ySrV6ZqMhVi9MoAt93u8JRP9wCq9Lg3-3PyVfeu9-M4lEZAP0F5OBmBsO3IqzUg-0JbMgz1ByTeLbzdWhg6chv4PWMnFwwm1I6WoJ3XBnkQVu0i0OmT083VF4Dm_vAHVW9PgIezOqJpiSvbsrlKusMxkToqG2j6acB29ByascOHpjZAkwrv-x-95Gxf-XitmmqYHpBWkGjTo2o11IaGAXBBkIHKR--R2MXGPyzbNWrw_4prBiZtw-_LHz_L2dbP_DM"/>
+</div>
+<h3 class="font-headline-md text-secondary-fixed mb-2">Executive Suite</h3>
+<p class="font-body-md text-surface-variant/80">High-level corporate dinners with integrated AV technology and absolute discretion.</p>
+</div>
+<div class="group">
+<div class="aspect-square overflow-hidden mb-6">
+<img alt="Garden Pavilion" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An open-air terrace dining area overlooking a serene pond with a traditional arched bridge. Small round tables are spaced generously apart, each with a single candle lantern. The twilight blue of the evening sky contrasts beautifully with the warm interior lights of the restaurant reflecting on the water. The mood is romantic, airy, and deeply connected to the natural garden environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgB3I2RS47o3IBnImZcbxqBYHf6MCDREnsjij9a7sok5U7kFp_IC7ISBSAVnB7_BQxlS4wHEI7wljSW_CNPnCoOn1CQduKsQpuSYv2Adr_mBH3H2UIkTCRy3VWtbaLTwnDnypJXrorXgdm0yM5aG2wmFz348AMcgUR4w95a_Z5NdGVj1DnB2FI-xSvTLPlYB7DLg6x5V8gzwf4j6yP9yXXK-Q7yji9_zYZazqDjRzSDn8cdCw4AwULWbQB7HGFKqIcO_JTHuUIzI0"/>
+</div>
+<h3 class="font-headline-md text-secondary-fixed mb-2">Garden Pavilion</h3>
+<p class="font-body-md text-surface-variant/80">Semi-outdoor spaces for cocktail receptions surrounded by the sound of flowing water.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Image Gallery -->
+<section id="gallery" class="py-section-padding">
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-primary mb-4">The Gallery of Stillness</h2>
+<p class="font-body-md text-on-surface-variant">A visual journey through our culinary artistry and the seasonal transformations of the garden.</p>
+</div>
+<a class="font-label-md text-secondary border-b border-secondary pb-1" href="#gallery">VIEW ALL MOMENTS</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+<div class="col-span-2 row-span-2 overflow-hidden bg-surface-container">
+<img alt="Tea Service" class="w-full h-full object-cover hover:opacity-90 transition-opacity" data-alt="Detailed close-up of a premium tea service at YUE GARDEN. A delicate porcelain teapot with a gold rim pours clear oolong tea into a matching cup. In the blurred background, a single branch of blooming cherry blossoms sits in a ceramic vase. The lighting is soft and natural, emphasizing the steam rising from the tea and the pristine, minimalist setting. The aesthetic is clean, tactile, and highly sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX9R1VFo5JcouyTEwqdrKQQgYFbKKaPfXrtOYH_ThDHrAvVXQLWZDKpVX1CUGIETg6MSp-n3LGFqelonYmJccZy2pcjJ2yh3_-u6XaRNDtrEdi5QuhGNG2QxI8WPcQWaCkJ7oDJDKCsSNhv7B44WSGczbKo_UI8aiZrclZORwOMdTOyzYiLJy6JeCz6UynztpPEbyZws0wrujBNxyyw4Hi6RJPxLlmCIFOYe9HIYVYPbnrouxXKz9Z9gU3Ed1xOfy4-sbsVwuiZjw"/>
+</div>
+<div class="overflow-hidden bg-surface-container aspect-square">
+<img alt="Culinary Detail" class="w-full h-full object-cover hover:opacity-90 transition-opacity" data-alt="A culinary masterpiece: a single piece of delicate dim sum garnished with gold leaf and fresh herbs, served on a textured charcoal-colored ceramic plate. The plate is positioned on a rustic wooden table with soft side lighting highlighting the steam and texture of the food. The background shows a hint of a garden window, maintaining the brand's Eastern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVMAIdX041PDrEuqafGw0WAjfeG5x3xBPsVrDCbHLZKEo8y8S8bmpoIP5h1akbKOpvBpv19Fu0Y8gtLr8iJdqvfNxqr4CnMtRwD8xZdhIfCzktd4Uqc28NtJ_rhg_yvmXVssP1ZMNR-Q9Hlwbv5GMO28sQZlOxN3BGb4E-HBUzj4JziTXJbYP-a7itadjZ1Gx6wq2XWwAAt6LN0AS7dr7vPZt_81AMcUIQKjvRMAVHmEyZcixtvJhs4Xr_1xbOgx-CgMQPqgZNl4w"/>
+</div>
+<div class="overflow-hidden bg-surface-container aspect-square">
+<img alt="Garden Corner" class="w-full h-full object-cover hover:opacity-90 transition-opacity" data-alt="A vertical shot of a Zen rock garden corner within the restaurant interior. Carefully raked white sand surrounds a large weathered boulder. A single bamboo water fountain spills gently into a stone basin. The light filters through a wooden screen, creating rhythmic shadows on the floor. The style is minimalist and evokes a deep sense of calm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv_upknrIenEHF6cBQpKfWyr52LrRnxqE-Z0yu4RG5BfTxHVWnk0EIRT-sdGuQxcX9Tyyl9jK166ecV1vpSQmYP9jA5NVfCLPF5ymJLslUNS7HRHAWsPA5FfEh1E1n3OVzUYSzXSR4aROyeTHOA9Sd8OB4WWM4tw-hFqScYNcTt7SpXzfvfl30ffRV62nU9Qh7KYI6tS_kbrPWY0VUGSkdvGB3aLvlKx_BtdH1QbYW566Ftcm5fBI8BOUIPP4qPntixB2zw9f-wmM"/>
+</div>
+<div class="col-span-2 overflow-hidden bg-surface-container h-64 md:h-auto">
+<img alt="Evening Atmosphere" class="w-full h-full object-cover hover:opacity-90 transition-opacity" data-alt="Wide interior shot of the main dining hall at dusk. The room is filled with large wooden tables and high-backed emerald green chairs. Massive windows overlook the lit garden outside. Warm pendant lights hang at varying heights, resembling stars. The composition is balanced and symmetrical, highlighting the luxurious yet understated architectural design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-mtZv8Hqn-lFgJlz11wDSpznntU_IYhrt9ysfQk28KWvqJEyP6awvFGl-FYoFvjEglg_6HVRSowWgddHNaxhWeuRnOdeqEsUlxIhm9lr0o1XLm5yEabakHAmflJw8iGUuK445TPdRAV9_7ssAkZJBcehNmVmzI30NV_dHU0wqtUQwVXaCp9Y8GfKCycPw5BrlUpeFfXH8JKw-TAoTxGI3qlG-rinqem7XLdqBT-HAJoM04ZRdqUvR1NEAiK0B2D4AusmXTGATW3A"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 md:px-24 flex flex-col items-center gap-8 bg-emerald-900 dark:bg-stone-950 border-t border-amber-500/20">
+<div class="font-serif text-xl text-amber-200">YUE GARDEN</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="2.html">Menu</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-amber-200" href="3.html">Private Dining</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="#gallery">Gallery</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="4.html">Reservations</a>
+<a class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60 hover:text-amber-400 transition-colors" href="4.html#contact">Contact</a>
+</nav>
+<div class="w-12 h-px bg-amber-500/30"></div>
+<p class="font-serif text-xs tracking-[0.2em] uppercase text-stone-300/60">© 2024 YUE GARDEN CHIAYI. ALL RIGHTS RESERVED.</p>
+</footer>
+</body></html>
